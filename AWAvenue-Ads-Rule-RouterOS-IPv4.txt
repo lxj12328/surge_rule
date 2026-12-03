@@ -661,7 +661,6 @@ ip dns static add address=240.0.0.1 name=p2pupdate.gamedl.qq.com
 ip dns static add address=240.0.0.1 name=p2pupgrade.gamedl.qq.com
 ip dns static add address=240.0.0.1 name=p3-be-pack-sign.pglstatp-toutiao.com
 ip dns static add address=240.0.0.1 name=p3-lm.adkwai.com
-ip dns static add address=240.0.0.1 name=p3-tt.byteimg.com
 ip dns static add address=240.0.0.1 name=p4-be-pack-sign.pglstatp-toutiao.com
 ip dns static add address=240.0.0.1 name=p5-be-pack-sign.pglstatp-toutiao.com
 ip dns static add address=240.0.0.1 name=p6-be-pack-sign.pglstatp-toutiao.com
