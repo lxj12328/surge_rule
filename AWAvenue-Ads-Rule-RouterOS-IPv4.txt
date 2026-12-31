@@ -287,6 +287,7 @@ ip dns static add address=240.0.0.1 name=bianxian.com
 ip dns static add address=240.0.0.1 name=bid.shanghailingye.cn
 ip dns static add address=240.0.0.1 name=bj-td-menta-01-callback.advlion.com
 ip dns static add address=240.0.0.1 name=bj.ad.track.66mobi.com
+ip dns static add address=240.0.0.1 name=bjuser.jpush.cn
 ip dns static add address=240.0.0.1 name=books-analytics-events.apple.com
 ip dns static add address=240.0.0.1 name=boost-cmp.hismarttv.com
 ip dns static add address=240.0.0.1 name=bootpreload.uve.weibo.com
@@ -322,6 +323,8 @@ ip dns static add address=240.0.0.1 name=cdn.hpplay.com.cn
 ip dns static add address=240.0.0.1 name=cdn.iads.unitychina.cn
 ip dns static add address=240.0.0.1 name=cdn.liftoff-creatives.io
 ip dns static add address=240.0.0.1 name=cdn.ynuf.aliapp.org
+ip dns static add address=240.0.0.1 name=ce3e75d5-ipv6.jpush.cn
+ip dns static add address=240.0.0.1 name=ce3e75d5.jpush.cn
 ip dns static add address=240.0.0.1 name=cfg.imtt.qq.com
 ip dns static add address=240.0.0.1 name=chat1.jd.com
 ip dns static add address=240.0.0.1 name=cheka.biz.weibo.com
@@ -348,6 +351,7 @@ ip dns static add address=240.0.0.1 name=commercial.shouji.360.cn
 ip dns static add address=240.0.0.1 name=conf.hpplay.cn
 ip dns static add address=240.0.0.1 name=config.chsmarttv.com
 ip dns static add address=240.0.0.1 name=config.inmobi.com
+ip dns static add address=240.0.0.1 name=config.jpush.cn
 ip dns static add address=240.0.0.1 name=config.unityads.unity3d.com
 ip dns static add address=240.0.0.1 name=cpc-service-square.aiclk.com
 ip dns static add address=240.0.0.1 name=cpro.baidustatic.com
@@ -479,6 +483,7 @@ ip dns static add address=240.0.0.1 name=ifacelog.iqiyi.com
 ip dns static add address=240.0.0.1 name=ifs.tanx.com
 ip dns static add address=240.0.0.1 name=ii.gdt.qq.com
 ip dns static add address=240.0.0.1 name=im-x.jd.com
+ip dns static add address=240.0.0.1 name=im64.jpush.cn
 ip dns static add address=240.0.0.1 name=image-ad.sm.cn
 ip dns static add address=240.0.0.1 name=image.hpplay.cn
 ip dns static add address=240.0.0.1 name=images.outbrainimg.com
@@ -502,9 +507,7 @@ ip dns static add address=240.0.0.1 name=irc.qubiankeji.com
 ip dns static add address=240.0.0.1 name=ixav-cse.avlyun.com
 ip dns static add address=240.0.0.1 name=iyfbodn.com
 ip dns static add address=240.0.0.1 name=janapi.jd.com
-ip dns static add address=240.0.0.1 name=jiguang.cn
 ip dns static add address=240.0.0.1 name=jp.ad.gameley.com
-ip dns static add address=240.0.0.1 name=jpush.cn
 ip dns static add address=240.0.0.1 name=jpush.html5.qq.com
 ip dns static add address=240.0.0.1 name=jpush.io
 ip dns static add address=240.0.0.1 name=jswebcollects.kugou.com
@@ -733,6 +736,7 @@ ip dns static add address=240.0.0.1 name=rt.applvn.com
 ip dns static add address=240.0.0.1 name=rtb.adxsenmeng.com
 ip dns static add address=240.0.0.1 name=rtb.voiceads.cn
 ip dns static add address=240.0.0.1 name=s.amazon-adsystem.com
+ip dns static add address=240.0.0.1 name=s.jpush.cn
 ip dns static add address=240.0.0.1 name=s1.cdn-sg.advlion.com
 ip dns static add address=240.0.0.1 name=s8t.teads.tv
 ip dns static add address=240.0.0.1 name=saad.ms.zhangyue.net
@@ -796,6 +800,7 @@ ip dns static add address=240.0.0.1 name=shihuo-new.log.shihuocdn.cn
 ip dns static add address=240.0.0.1 name=shihuo.log.shihuocdn.cn
 ip dns static add address=240.0.0.1 name=shouji.sogou.com
 ip dns static add address=240.0.0.1 name=sigmob.com
+ip dns static add address=240.0.0.1 name=sis-ipv6.jpush.cn
 ip dns static add address=240.0.0.1 name=skdisplay.jd.com
 ip dns static add address=240.0.0.1 name=sl.hpplay.cn
 ip dns static add address=240.0.0.1 name=slb-p2p.vcloud.ks-live.com
@@ -806,6 +811,8 @@ ip dns static add address=240.0.0.1 name=sms.ads.oppomobile.com
 ip dns static add address=240.0.0.1 name=sngmta.qq.com
 ip dns static add address=240.0.0.1 name=snowflake.qq.com
 ip dns static add address=240.0.0.1 name=ssapi.anythinktech.com
+ip dns static add address=240.0.0.1 name=ssp-sdk-api.jiguang.cn
+ip dns static add address=240.0.0.1 name=ssp-sdk-status.jiguang.cn
 ip dns static add address=240.0.0.1 name=ssp.cloooud.com
 ip dns static add address=240.0.0.1 name=staging-notify.sec.miui.com
 ip dns static add address=240.0.0.1 name=stat.dongqiudi.com
@@ -815,6 +822,8 @@ ip dns static add address=240.0.0.1 name=static.ads-twitter.com
 ip dns static add address=240.0.0.1 name=static.fancyapi.com
 ip dns static add address=240.0.0.1 name=statichf.shihuocdn.cn
 ip dns static add address=240.0.0.1 name=statics.woozooo.com
+ip dns static add address=240.0.0.1 name=stats-ipv6.jpush.cn
+ip dns static add address=240.0.0.1 name=stats.jpush.cn
 ip dns static add address=240.0.0.1 name=stats.wp.com
 ip dns static add address=240.0.0.1 name=statsigapi.net
 ip dns static add address=240.0.0.1 name=stg-data.ads.heytapmobi.com
@@ -892,6 +901,7 @@ ip dns static add address=240.0.0.1 name=tracker.gitee.com
 ip dns static add address=240.0.0.1 name=tracking-adnet.vivo.com.cn
 ip dns static add address=240.0.0.1 name=tracking.miui.com
 ip dns static add address=240.0.0.1 name=tracking.rus.miui.com
+ip dns static add address=240.0.0.1 name=tsis.jpush.cn
 ip dns static add address=240.0.0.1 name=tstatic.66mobi.com
 ip dns static add address=240.0.0.1 name=tuiguang.meitu.com
 ip dns static add address=240.0.0.1 name=tvapp.hpplay.cn
@@ -927,6 +937,7 @@ ip dns static add address=240.0.0.1 name=update0.aiclk.com
 ip dns static add address=240.0.0.1 name=upgrade-update.hismarttv.com
 ip dns static add address=240.0.0.1 name=uranus.jd.com
 ip dns static add address=240.0.0.1 name=us.l.qq.com
+ip dns static add address=240.0.0.1 name=user.jpush.cn
 ip dns static add address=240.0.0.1 name=usr-api.aiclk.com
 ip dns static add address=240.0.0.1 name=utoken.umeng.com
 ip dns static add address=240.0.0.1 name=v.110route.cn
